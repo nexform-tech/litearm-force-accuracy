@@ -5,17 +5,31 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "litearm-force-accuracy"
 version = "0.1.0"
-description = "Tooling to measure end-effector force error and force-control accuracy of the LiteArm robotic manipulator series."
+description = "Measure LiteArm end-effector force from joint torques and compare it with a hand-pull or force-gauge reference."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "Apache-2.0" }
-dependencies = []
+dependencies = [
+    "numpy>=1.23",
+    "pyserial>=3.4",
+]
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+pinocchio = ["numpy>=1.23", "pin>=3.0"]
+
+[project.scripts]
+litearm-force-cli = "litearm_force_accuracy.cli:main"
+litearm-force-gui = "litearm_force_accuracy.gui:main"
+
+[tool.setuptools]
+include-package-data = true
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+litearm_force_accuracy = ["_kin/*.c", "_kin/*.h"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
