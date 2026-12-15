@@ -1,0 +1,6 @@
+﻿time,pose_j1_rad,pose_j2_rad,pose_j3_rad,pose_j4_rad,pose_j5_rad,pose_j6_rad,pose_j7_rad,direction,gauge_direction,mode,Fnorm_N,gauge_N,error_N,rel_percent,csv
+2026-12-14 14:36:12,1.571349,-1.572116,-0.000191,-1.657321,-0.002098,-0.000191,-0.000572,+x,+X,peak_window,8.452291,9.807,-1.354709,-13.814,/home/qaz/litearm-force-accuracy-github/data/ee_force_20261214_143540.csv
+2026-12-14 14:36:38,1.570582,-1.572116,-0.000191,-1.657321,-0.002098,-0.000191,-0.000572,+x,+X,peak_window,8.578895,9.807,-1.228105,-12.523,/home/qaz/litearm-force-accuracy-github/data/ee_force_20261214_143619.csv
+2026-12-14 14:36:56,1.570582,-1.572116,-0.000191,-1.657321,-0.002098,-0.000191,-0.000572,+x,+X,peak_window,9.152780,9.807,-0.654220,-6.671,/home/qaz/litearm-force-accuracy-github/data/ee_force_20261214_143642.csv
+2026-12-14 14:37:13,1.570582,-1.572116,-0.000191,-1.657321,-0.002098,-0.000191,-0.000572,+x,+X,peak_window,9.063995,9.807,-0.743005,-7.576,/home/qaz/litearm-force-accuracy-github/data/ee_force_20261214_143658.csv
+2026-12-14 14:37:29,1.570582,-1.572116,-0.000191,-1.657321,-0.002098,-0.000191,-0.000572,+x,+X,peak_window,9.139683,9.807,-0.667317,-6.804,/home/qaz/litearm-force-accuracy-github/data/ee_force_20261214_143715.csv
